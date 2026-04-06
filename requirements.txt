@@ -1,0 +1,13 @@
+# No external packages required; uses stdlib
+# Student Advising System
+# This project uses only the Python standard library (tkinter, sqlite3).
+# No required pip packages are needed to run the app.
+# Recommended Python version: 3.10+
+
+# Optional development / build tools (uncomment to install):
+# pyinstaller==5.11.0    # build standalone executables
+# black==24.3.0          # code formatter (optional)
+# pylint==2.18.0         # optional linting
+
+# To install optional tools, run:
+# pip install pyinstaller black pylint
